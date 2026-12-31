@@ -22,7 +22,8 @@ export default function TitlebarImageList({ photos, fetchPhotos }) {
             {photos.map((item) => (
                 <ImageListItem key={item._id}>
                     <img
-                        src={`http://localhost:7002${item.imageUrl}`}
+                        // src={`http://localhost:7002${item.imageUrl}`}
+                        src={item.imageUrl?.startsWith('/') && !item.imageUrl.startsWith(import.meta.env.BASE_URL) ? `http://localhost:7002${item.imageUrl}` : item.imageUrl}
                         alt={item.title}
                         loading="lazy"
                     />
