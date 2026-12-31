@@ -3,6 +3,7 @@ import { useState } from 'react'
 import Axios from 'axios'
 import TodosView from './TodosView'
 import AddTodoModal from './AddTodoModal'
+import { demoTodos } from '../demoData'
 const TodosList = () => {
     const [todos, setTodos] = useState([])
     const [search, setSearch] = useState("")
@@ -19,6 +20,8 @@ const TodosList = () => {
         }
         catch (err) {
             console.error('Error fetching todos:', err)
+            setTodos(demoTodos)
+
         }
     }
     useEffect(() => {

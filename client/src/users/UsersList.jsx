@@ -2,6 +2,7 @@ import UserView from './UserView'
 import { useEffect, useState } from 'react'
 import Axios from 'axios'
 import AddUserModal from './AddUserModal'
+import { demoUsers } from '../demoData'
 const UsersList = () => {
     const [users, setUsers] = useState([])
     const [select, setSelect] = useState("all")
@@ -16,6 +17,8 @@ const UsersList = () => {
         }
         catch (err) {
             console.error('Error fetching users:', err)
+            setUsers(demoUsers)
+            setNum(demoUsers.length)
         }
     }
     useEffect(() => {
