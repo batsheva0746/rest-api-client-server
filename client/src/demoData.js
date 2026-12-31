@@ -71,26 +71,3 @@ export const demoPosts = [
     body: "שילוב נכון של רכיבי MUI עם מעט CSS מותאם אישית נותן תוצאה מודרנית ונקייה בלי להעמיס על המסך.",
   },
 ];
-
-export const demoPhotos = [
-  {
-    _id: "ph1",
-    title: "מחשב נייד בתאורה כהה",
-    imageUrl: `${base}1.jpg`,
-  },
-  {
-    _id: "ph2",
-    title: "עמדת עבודה עם קפה ומחברת",
-    imageUrl: `${base}2.jpg`,
-  },
-  {
-    _id: "ph3",
-    title: "סביבת פיתוח כפולת מסכים",
-    imageUrl: `${base}3.jpg`,
-  },
-  {
-    _id: "ph4",
-    title: "קוד, משקפיים ומחברת",
-    imageUrl: `${base}4.jpg`,
-  },
-];

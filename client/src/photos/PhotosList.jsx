@@ -3,7 +3,6 @@ import { useState } from 'react'
 import Axios from 'axios'
 import AddPhotoModal from './AddPhotoModal'
 import PhotoView from './PhotoView'
-import { demoPhotos } from '../demoData';
 
 const PhotosList = () => {
     const [photos, setPhotos] = useState([])
@@ -14,7 +13,6 @@ const PhotosList = () => {
         }
         catch (err) {
             console.error('Error fetching photos:', err)
-            setPhotos(demoPhotos);
         }
 
     }
